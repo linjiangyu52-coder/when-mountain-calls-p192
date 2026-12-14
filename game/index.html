@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When the Mountain Calls — Nine Regions, One Pack, No Free Steps</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #10141c; color: #d8e2f0; font-family: ui-monospace, "DejaVu Sans Mono", monospace; }
+  header { padding: 10px 18px 2px; }
+  h1 { margin: 0; font-size: 25px; letter-spacing: .5px; color: #f2d492; }
+  h1 small { color: #9fb4d0; font-size: 14px; font-weight: normal; }
+  #legend { padding: 2px 18px 8px; font-size: 12.5px; color: #8fa5c4; }
+  main { display: flex; gap: 14px; padding: 0 18px 14px; align-items: flex-start; }
+  #map { font-size: 21px; line-height: 1.18; letter-spacing: 2.5px; background: #161d2a; border: 1px solid #33445f; border-radius: 8px; padding: 12px 14px; margin: 0; }
+  #panel { flex: 1; min-width: 380px; display: flex; flex-direction: column; gap: 8px; }
+  .box { background: #161d2a; border: 1px solid #33445f; border-radius: 8px; padding: 8px 12px; font-size: 13.5px; line-height: 1.45; }
+  .box h3 { margin: 0 0 4px; font-size: 14px; color: #f2d492; }
+  .box p { margin: 2px 0; }
+  .box ul { margin: 4px 0 2px; padding-left: 18px; }
+  .encounter { border-color: #b3543f; background: #241a20; }
+  .encounter h3 { color: #ff9d7a; }
+  .swap { border-color: #c9a227; background: #26200f; }
+  .over { border-color: #5f9e6e; }
+  .clue { color: #a8d8a8; }
+  .intent-line b { color: #ff9d7a; }
+  .minimap { margin: 4px 0 0; font-size: 13px; color: #9fb4d0; }
+  .credits { color: #7e93b3; font-size: 12px; }
+  .hero { color: #ffe27a; font-weight: bold; }
+  .rock { color: #5a6c8a; } .pine { color: #4e8a5a; } .path { color: #7d8ea9; }
+  .scree { color: #a08b62; } .ice { color: #aee3ff; } .chasm { color: #ff7a6b; }
+  .shadow { color: #6b5a9e; } .snow { color: #eef4ff; } .water { color: #4db8e8; }
+  .exit { color: #ffd76b; font-weight: bold; } .shrine, .relic { color: #ffe27a; font-weight: bold; }
+  .item { color: #8fe388; font-weight: bold; }
+  .foe { color: #ff8f7a; font-weight: bold; } .foe-hot { color: #ff5340; font-weight: bold; background: #3a1a16; }
+  .intent { color: #ff5340; font-weight: bold; }
+</style>
+</head>
+<body>
+<header><h1>WHEN THE MOUNTAIN CALLS <small>— nine regions, one pack, no free steps · an ASCII roguelike where every foe shows its intent and every slot is a decision</small></h1></header>
+<div id="legend"></div>
+<main>
+  <pre id="map"></pre>
+  <section id="panel"></section>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
