@@ -61,6 +61,10 @@ function carve(region, x0, y0, x1, y1, rng) {
     if (x !== x1 && (y === y1 || rng.chance(0.62))) x += Math.sign(x1 - x);
     else if (y !== y1) y += Math.sign(y1 - y);
   }
+  // Clear the destination itself, so no exit is ever sealed by rock or pine.
+  if (x1 > 0 && y1 > 0 && x1 < W - 1 && y1 < H - 1 && (region.tiles[y1][x1] === '#' || region.tiles[y1][x1] === 'T')) {
+    region.tiles[y1][x1] = '.';
+  }
 }
 function scatterHazard(region, glyph, rng, count) {
   // A band across the middle: you must cross it, detour at its ends, or bring the gear.
